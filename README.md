@@ -38,6 +38,7 @@ My goal is to understand neural networks from the ground up, starting with basic
 - PyTorch
 - Jupyter Notebook
 - Git & GitHub
+- Visual Studio Code
 
 ## 📅 Daily Progress
 
