@@ -44,8 +44,8 @@ My goal is to understand neural networks from the ground up, starting with basic
 
 | Day | Topic | Status |
 |---|---|---|
-| Day 001 | Introduction to Neural Networks | 🔄 In Progress |
-| Day 002 | [Upcoming Topic] | ⏳ Pending |
+| Day 001 | Introduction to Neural Networks | DONE |
+| Day 002 | [Upcoming Topic] | 🔄 In Progress |
 | Day 003 | [Upcoming Topic] | ⏳ Pending |
 
 *This table will be updated as I progress through the challenge.*
